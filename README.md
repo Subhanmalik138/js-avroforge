@@ -1,2 +1,3 @@
-# js-avroforge
-AvroForge — zero-dependency Apache Avro schema codec, schema-resolution reader and Object Container File CLI for Node.js
+# AvroForge
+
+Zero-dependency Apache Avro toolkit for Node.js: schema codec, schema resolution and Object Container File tool. Work in progress.

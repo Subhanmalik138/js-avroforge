@@ -1,0 +1,4 @@
+node_modules/
+*.avro
+coverage/
+.DS_Store
